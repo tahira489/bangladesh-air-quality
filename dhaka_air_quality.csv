@@ -779,4 +779,5 @@ date,time_bst,day_of_week,session,city,aqi,aqi_category,pm25_ugm3,pm10_ugm3,who_
 2026-11-29,00:03,Sunday,Morning,Dhaka,168,Unhealthy,,,,p2,23,57,3.06,1
 2026-11-29,04:25,Sunday,Morning,Dhaka,149,Unhealthy for Sensitive Groups,,,,p2,21,62,3.06,22
 2026-11-29,15:54,Sunday,Afternoon,Dhaka,80,Moderate,,,,p2,31,32,2.78,4
-2026-11-30,00:37,Monday,Morning,Dhaka,164,Unhealthy,,,N/A,p2,23,49,2.5,352
+2026-11-30,00:37,Monday,Morning,Dhaka,164,Unhealthy,,,,p2,23,49,2.5,352
+2026-11-30,04:35,Monday,Morning,Dhaka,165,Unhealthy,,,N/A,p2,21,53,2.5,15
